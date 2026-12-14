@@ -1,0 +1,12 @@
+{
+  "$comment": "The ENTIRE standards footprint a consuming repo commits. Written by /techtura-standards:bootstrap — do not hand-author. Pushing a new standard to Techtura/techtura-standards propagates here on next session start via autoUpdate; no per-repo PR needed.",
+  "extraKnownMarketplaces": {
+    "techtura": {
+      "source": { "source": "github", "repo": "Techtura/techtura-standards" },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "techtura-standards@techtura": true
+  }
+}
